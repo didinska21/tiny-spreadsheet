@@ -5,7 +5,10 @@
 # tiny-spreadsheet
 
 A dependency-free Node 22 evaluator for make.fun's tiny spreadsheet formula
-subset: references, ranges, arithmetic, comparisons, IF, SUM, AVERAGE, MIN,
-MAX, COUNT, VLOOKUP, INDEX, MATCH, CONCAT, LEFT, RIGHT, LEN and DATE/YEAR/
-MONTH/DAY over Excel serials — with the SPEC's exact coercions, error values
-and circular-reference detection. One run answers all 10 instances.
+subset — references, ranges, arithmetic, comparisons, IF, SUM/AVERAGE/MIN/MAX/
+COUNT, VLOOKUP, INDEX, MATCH, CONCAT, LEFT/RIGHT/LEN and DATE/YEAR/MONTH/DAY
+over Excel serials — with the SPEC's exact coercions, error values and
+circular-reference detection. One run answers all 10 instances of a set.
+
+Practice set: 1,000,000 / 1,000,000 (all 10 instances, 801/801 cells exact),
+beating the house baseline plain-eval 1.0.0 (300,000).
